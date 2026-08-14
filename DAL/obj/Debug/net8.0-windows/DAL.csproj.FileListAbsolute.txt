@@ -1,0 +1,34 @@
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\DAL.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\refint\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\DAL\obj\Debug\net8.0-windows\ref\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\DAL.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\refint\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\DAL\obj\Debug\net8.0-windows\ref\DAL.dll

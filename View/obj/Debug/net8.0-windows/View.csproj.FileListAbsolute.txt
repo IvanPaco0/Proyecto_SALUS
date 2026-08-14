@@ -1,0 +1,90 @@
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.exe
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.deps.json
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.runtimeconfig.json
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.dll
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.pdb
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.Properties.Resources.resources
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.csproj.GenerateResource.cache
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.AssemblyInfo.cs
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.dll
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\refint\View.dll
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.pdb
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.genruntimeconfig.cache
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\ref\View.dll
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.FormHome.resources
+D:\Carpeta de Proyecto\Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.FormLogin.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.FormHome.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.FormLogin.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.Properties.Resources.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.csproj.GenerateResource.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\refint\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\View.exe
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\View.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\View.runtimeconfig.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\View.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\bin\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.genruntimeconfig.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\ref\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.SubModulos.FormCambiarClave.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\View\obj\Debug\net8.0-windows\View.SubModulos.FormGestionarUsuario.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.exe
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.runtimeconfig.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\View.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\bin\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.FormHome.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.FormLogin.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.Properties.Resources.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.SubModulos.FormCambiarClave.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.SubModulos.FormGestionarUsuario.resources
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.csproj.GenerateResource.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\refint\View.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\View.genruntimeconfig.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\View\obj\Debug\net8.0-windows\ref\View.dll

@@ -1,0 +1,38 @@
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\BLL.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\refint\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BLL\obj\Debug\net8.0-windows\ref\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\BLL.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\refint\BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\ref\BLL.dll

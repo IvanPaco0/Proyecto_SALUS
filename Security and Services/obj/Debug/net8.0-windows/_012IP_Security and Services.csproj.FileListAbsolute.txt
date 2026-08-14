@@ -1,0 +1,19 @@
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\_012IP_Security and Services.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\_012IP_Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\_012IP_Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\_012IP_BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\_012IP_BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_S.B5AF6249.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\refint\_012IP_Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\_012IP_Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\ref\_012IP_Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Idiomas\ConfigLenguage.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Idiomas\en.Json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Idiomas\es.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Idiomas\ja.Json

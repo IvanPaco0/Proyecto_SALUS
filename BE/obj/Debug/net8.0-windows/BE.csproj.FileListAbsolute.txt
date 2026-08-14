@@ -1,0 +1,22 @@
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\bin\Debug\net8.0-windows\BE.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\BE.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\BE.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\BE.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\BE.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\refint\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\BE\obj\Debug\net8.0-windows\ref\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\bin\Debug\net8.0-windows\BE.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\BE.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\BE.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\BE.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\BE.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\refint\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BE\obj\Debug\net8.0-windows\ref\BE.dll

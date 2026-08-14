@@ -1,0 +1,30 @@
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\bin\Debug\net8.0-windows\Security and Services.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security.5D1450E9.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\refint\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software - Copy\Security and Services\obj\Debug\net8.0-windows\ref\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Security and Services.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\bin\Debug\net8.0-windows\BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security.5D1450E9.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\refint\Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\Security and Services\obj\Debug\net8.0-windows\ref\Security and Services.dll

@@ -1,0 +1,23 @@
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_BLL.deps.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_BE.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_DAL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_Security and Services.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_BE.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_DAL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\_012IP_Security and Services.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.csproj.AssemblyReference.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.AssemblyInfoInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.AssemblyInfo.cs
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.csproj.CoreCompileInputs.cache
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.csproj.Up2Date
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\refint\_012IP_BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\_012IP_BLL.pdb
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\obj\Debug\net8.0-windows\ref\_012IP_BLL.dll
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\Idiomas\ConfigLenguage.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\Idiomas\en.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\Idiomas\es.json
+D:\Carpeta de Proyecto\BETA_Trabajo de Ingenieria de software\BLL\bin\Debug\net8.0-windows\Idiomas\ja.json

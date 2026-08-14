@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FormHome.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormAltaMedico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormCambiarClave.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormCambiarIdioma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormGestionarUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormGestionPerfiles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormInicio.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormRegistrarPacientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SubModulos\FormReservarTurno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
